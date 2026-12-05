@@ -1,1 +1,28 @@
+# Thief: The Dark Project Remastered — Research & Mods
 
+This repository is the hub for my *Thief: The Dark Project Remastered* research wiki and standalone KEX/NewDark mods.
+
+## Wiki
+
+All reverse-engineering notes, binary findings, and configuration guides are stored in the **[Thief-Research Wiki](https://github.com/Aftonstjarna/Thief-Research/wiki)**:
+
+- [Research notes](https://github.com/Aftonstjarna/Thief-Research/wiki/Research)
+- [Detection mechanics and the Ghost achievement](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-DETECTION-AND-GHOST-ACHIEVEMENT)
+- [Detection triggers, conversations, and creature audit](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-DETECTION-TRIGGERS-AND-CREATURES)
+- [FM overrides, mod loading order, and `uber_mod_path`](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-FM-OVERRIDES-AND-MOD-LOADING)
+- [Mods, KEX packaging, and config paths](https://github.com/Aftonstjarna/Thief-Research/wiki/Mods)
+
+## Mods
+
+| Mod | Links | Description |
+|---|---|---|
+| **Commitment Issues** | [Repo](https://github.com/Aftonstjarna/thief-commitment-issues) · [Latest Release](https://github.com/Aftonstjarna/thief-commitment-issues/releases/latest) | Restricts quicksaving and/or quickloading when below a configured health percentage or while an active hostile enemy is searching or fighting. |
+| **Detection Notification** | [Repo](https://github.com/Aftonstjarna/thief-detect-notify) · [Latest Release](https://github.com/Aftonstjarna/thief-detect-notify/releases/latest) | Displays a `[DETECTED]` HUD message as soon as you are detected in a way that marks `Detected?` as `Yes` and disqualifies the Ghost achievement. |
+| **Mid-Mission Stats** | [Repo](https://github.com/Aftonstjarna/thief-mid-mission-stats) · [Latest Release](https://github.com/Aftonstjarna/thief-mid-mission-stats/releases/latest) | Adds a hotkey to open Mission Stats and Campaign Stats during a mission, including Thief 2 fan mission stats when applicable. |
+| **No Enemy Dark Glow** | [Repo](https://github.com/Aftonstjarna/thief-no-enemy-glow) · [Latest Release](https://github.com/Aftonstjarna/thief-no-enemy-glow/releases/latest) | Replaces `materials/ND-IR_rim.png` with solid black to remove the dark-room rim sheen on remastered characters and objects. |
+| **Safe Autosave** | [Repo](https://github.com/Aftonstjarna/thief-safe-autosave) · [Latest Release](https://github.com/Aftonstjarna/thief-safe-autosave/releases/latest) | Periodically autosaves at mission start and on a configured interval while alive and within safe health and enemy alert thresholds. |
+
+---
+
+> [!NOTE]
+> The research notes, mods, and documentation linked here were created with AI assistance and reviewed and playtested by the maintainer.
