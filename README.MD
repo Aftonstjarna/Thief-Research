@@ -10,6 +10,9 @@ All reverse-engineering notes, binary findings, and configuration guides are sto
 - [Detection mechanics and the Ghost achievement](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-DETECTION-AND-GHOST-ACHIEVEMENT)
 - [Detection triggers, conversations, and creature audit](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-DETECTION-TRIGGERS-AND-CREATURES)
 - [FM overrides, mod loading order, and `uber_mod_path`](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-FM-OVERRIDES-AND-MOD-LOADING)
+- [HUD status bars, cHPBar, and DarkOverlay](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-HUD-HPBAR-AND-DARKOVERLAY)
+- [First-person camera, vertical pitch, and head-offset mechanics](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-FIRST-PERSON-CAMERA-AND-PITCH)
+- [Config stores, persistence, RmlUi Lua bindings, and `.cfg` mechanics](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-CFG-PERSISTENCE-AND-RMLUI-CONFIG)
 - [Mods, KEX packaging, and config paths](https://github.com/Aftonstjarna/Thief-Research/wiki/Mods)
 
 ## Mods
