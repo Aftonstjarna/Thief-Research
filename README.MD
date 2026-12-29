@@ -4,7 +4,7 @@ This repository is the hub for my *Thief: The Dark Project Remastered* research 
 
 ## Wiki
 
-All reverse-engineering notes, binary findings, and configuration guides are stored in the **[Thief-Research Wiki](https://github.com/Aftonstjarna/Thief-Research/wiki)** ([Master Research Index](https://github.com/Aftonstjarna/Thief-Research/wiki/Research)):
+All reverse-engineering notes, binary findings, and configuration guides are published on the **[Thief-Research Wiki (GitHub Pages)](https://aftonstjarna.github.io/Thief-Research/)** and the editable **[GitHub Wiki](https://github.com/Aftonstjarna/Thief-Research/wiki)** ([Master Research Index](https://aftonstjarna.github.io/Thief-Research/Research/)):
 
 ### Gameplay, AI, and Stealth
 
@@ -16,6 +16,7 @@ All reverse-engineering notes, binary findings, and configuration guides are sto
 - [Footsteps, surface materials, and AI sound propagation](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-Footsteps-Materials-and-Sound-Propagation)
 - [Physics bash damage, thrown hammers, and the Holy Symbol](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-Physics-Bash-Damage-Hammers-and-Holy-Symbol)
 - [Squirrel cheats, physics control, and AI suppression](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-Squirrel-Cheats-Physics-and-AI-Control)
+- [The Sword: The "666 Route"](https://github.com/Aftonstjarna/Thief-Research/wiki/Research-The-Sword-666-Route)
 
 ### Engine, Camera, HUD, and Media
 
@@ -53,6 +54,25 @@ All reverse-engineering notes, binary findings, and configuration guides are sto
 | **Safe Autosave** | [Repo](https://github.com/Aftonstjarna/thief-safe-autosave) · [Latest Release](https://github.com/Aftonstjarna/thief-safe-autosave/releases/latest) | Periodically autosaves at mission start and on a configured interval while alive and within safe health and enemy alert thresholds, with optional per-mission slots and rotating hidden backups. |
 | **Thief II: The Metal Age — Impatient Edition** *(Very early, don't download unless you're ready to be a beta tester)* | [Repo](https://github.com/Aftonstjarna/thief-2-impatient-edition) · [Releases](https://github.com/Aftonstjarna/thief-2-impatient-edition/releases) | Cross-platform GUI and CLI installer that packages your own *Thief II* installation into a patched `fms/thief_2.kpf` campaign for *Thief: The Dark Project Remastered* (with ported 64-bit Squirrel scripts, DML fixes, and asset conversion). |
 | **Transparent Water Crystal** | [Repo](https://github.com/Aftonstjarna/thief-transparent-water-crystal) · [Latest Release](https://github.com/Aftonstjarna/thief-transparent-water-crystal/releases/latest) | Restores deep-blue translucent glass shading to the remastered Water Crystal (`ND-wcrystal.mtl`) while keeping reflections and water shimmer. |
+
+---
+
+## How GitHub Pages Mirroring Works
+
+The [Deploy GitHub Pages](.github/workflows/deploy-pages.yml) workflow runs automatically on every wiki edit (`gollum`), on pushes to `main`, or via manual dispatch. It checks out `Thief-Research.wiki.git`, runs `scripts/prepare_docs.py` to rewrite wiki links, align section anchors, and generate the navigation tree from `_Sidebar.md`, builds the site with `mkdocs build --strict`, and attaches `tablesort.js` for client-side column sorting.
+
+### Local Preview
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+python3 scripts/prepare_docs.py \
+  --wiki-dir /path/to/Thief-Research.wiki \
+  --out-dir docs \
+  --base-config mkdocs.base.yml \
+  --out-config mkdocs.generated.yml
+.venv/bin/mkdocs serve -f mkdocs.generated.yml
+```
 
 ---
 

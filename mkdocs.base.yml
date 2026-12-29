@@ -1,0 +1,61 @@
+site_name: Thief Remastered Research Wiki
+site_url: https://aftonstjarna.github.io/Thief-Research/
+repo_url: https://github.com/Aftonstjarna/Thief-Research
+repo_name: Aftonstjarna/Thief-Research
+edit_uri: wiki/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+  favicon: images/thief1-icon.svg
+  logo: images/thief1-icon.svg
+  palette:
+    - scheme: slate
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - toc.integrate
+    - content.action.view
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - attr_list
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
+  - javascripts/tables.js
+
+extra_css:
+  - stylesheets/extra.css

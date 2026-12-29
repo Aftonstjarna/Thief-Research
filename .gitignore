@@ -1,0 +1,7 @@
+docs/
+site/
+mkdocs.generated.yml
+.wiki-src/
+.venv/
+__pycache__/
+*.pyc
